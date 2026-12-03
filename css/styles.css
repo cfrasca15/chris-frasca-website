@@ -728,6 +728,18 @@ footer.site-footer ul { list-style: none; padding: 0; margin: 0; display: flex; 
 .guide ul.plain { color: var(--stone); padding-left: 20px; }
 .guide ul.plain li { margin-bottom: 8px; }
 /* Turning 65 guide: the 7-month sign-up window graphic */
+.size-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 22px 0 14px; }
+.size-card { background: var(--white); border: 1px solid var(--line); border-top: 4px solid var(--success); border-radius: var(--radius); padding: 20px 20px 18px; display: flex; flex-direction: column; }
+.size-card-small { border-top-color: var(--brass); }
+.size-card .size-head { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--stone); }
+.size-card .size-head strong { display: block; font-family: var(--font-display); font-size: 1.6rem; text-transform: none; letter-spacing: 0; color: var(--ink); line-height: 1.25; }
+.size-card .size-order { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 6px; }
+.size-card .size-order li { margin: 0; padding: 10px 12px; border-radius: 8px; background: var(--paper-dim); color: var(--ink); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+.size-card .size-order li:first-child { background: var(--ink); color: var(--white); }
+.size-card .size-order span { display: block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.85; }
+.size-card .size-means { margin: auto 0 0; padding: 10px 12px; border-radius: 8px; background: #E7F1EA; font-size: 0.95rem; line-height: 1.45; color: var(--charcoal); }
+.size-card-small .size-means { background: #F8EEDD; }
+@media (max-width: 600px) { .size-cards { grid-template-columns: 1fr; } }
 .iep-window { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 22px 20px; margin: 22px 0 10px; }
 .iep-title { font-family: var(--font-display); font-weight: 700; color: var(--ink); font-size: 1.15rem; margin: 0 0 16px; }
 .iep-grid { display: grid; grid-template-columns: repeat(3, 1fr) 1.5fr repeat(3, 1fr); gap: 6px; }
