@@ -1,4 +1,5 @@
-// Call-back request form on the plan-changes landing page. Posts to the same
+// Call-back request form on the plan-changes landing page and the turning 65 pages
+// (data-topic on the form says which page). Posts to the same
 // contact function (name + phone required, email optional) and counts as a
 // contact-form conversion.
 document.addEventListener('DOMContentLoaded', () => {
@@ -22,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
       email: data.email,
       consent: data.consent,
       website: data.website,
-      topic: 'Call-back request (landing page)',
+      topic: form.dataset.topic || 'Call-back request (landing page)',
       message: `Best time to call: ${bestTime}`,
       startedAt
     };
