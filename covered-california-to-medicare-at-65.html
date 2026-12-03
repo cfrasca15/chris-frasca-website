@@ -124,7 +124,7 @@
       <nav class="primary-nav">
       <a href="/index.html">Home</a>
       <a href="/medicare-help.html">Medicare Help</a>
-      <a href="/events.html">Annual Enrollment Events</a>
+      <a href="/events.html">Workshops</a>
       <a href="/bookings.html">Book a Consultation</a>
       <a href="/contact.html">Contact</a>
       <a href="/contact.html" class="btn btn-primary nav-cta">Get No-Cost Guidance</a>
@@ -145,7 +145,7 @@
       <p class="lede">When your financial help ends, when to sign up for Medicare, and how to cancel your Covered California plan without a gap or a double bill.</p>
       <div class="hero-cta-row">
         <a href="tel:9492596744" class="btn btn-primary">Call 949-259-6744</a>
-        <a href="/plan-changes.html#callback" class="btn btn-ghost">Request a Call Back</a>
+        <a href="#callback" class="btn btn-ghost">Request a Call Back</a>
       </div>
       <p class="agent-id"><strong>Chris Frasca Insurance Services</strong> &middot; California Insurance License No. 0L86243</p>
     </div>
@@ -154,8 +154,6 @@
 
 <section>
   <div class="wrap guide">
-    <p class="fine-print">Last updated November 20, 2026. Facts come from Covered California, HealthCare.gov and Medicare.gov and are linked in the sources below.</p>
-
     <div class="answer-box">
       <p><strong>The short version:</strong> Covered California doesn't move you to Medicare, and it doesn't cancel your plan for you. Sign up for Medicare during your Initial Enrollment Period, tell Covered California within 30 days, and cancel your Covered California plan at least 14 days before you want it to end. Once you are eligible for Medicare, you generally can't get financial help with a Covered California plan.</p>
     </div>
@@ -238,11 +236,53 @@
     <p>I'll walk you through when to sign up, when to cancel, and how you want to get your Medicare coverage, with no cost and no pressure. I review the plans I represent, which is a limited number of insurance organizations. I meet clients in person in Orange County and by phone or video in Orange County and Ventura County.</p>
     <div class="hero-cta-row" style="margin-top:16px;">
       <a href="tel:9492596744" class="btn btn-primary">Call 949-259-6744</a>
-      <a href="/plan-changes.html#callback" class="btn btn-outline">Request a Call Back</a>
       <a href="/bookings.html" class="btn btn-outline">Book a Time</a>
     </div>
 
+    <div id="callback" style="max-width:640px;margin-top:32px;scroll-margin-top:150px;">
+    <h3>Prefer a call back?</h3>
+    <p>Leave your number and a good time, and I'll call you. No obligation and no cost.</p>
+    <div class="form-card">
+      <form id="callback-form" data-topic="Call-back request (Covered California page)">
+        <div class="hp-field" aria-hidden="true">
+          <label for="cb-website">Leave this field empty</label>
+          <input type="text" id="cb-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="cb-first">First name</label>
+          <input type="text" id="cb-first" name="firstName" autocomplete="given-name" required>
+        </div>
+        <div class="field">
+          <label for="cb-phone">Phone number</label>
+          <input type="tel" id="cb-phone" name="phone" autocomplete="tel" inputmode="tel" minlength="10" required>
+        </div>
+        <div class="field">
+          <label for="cb-email">Email <span class="hint">(optional)</span></label>
+          <input type="email" id="cb-email" name="email" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="cb-time">Best time to call <span class="hint">(optional)</span></label>
+          <select id="cb-time" name="bestTime">
+            <option>Anytime</option>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+          </select>
+        </div>
+        <div class="field consent-field">
+          <label class="consent-label" for="cb-consent">
+            <input type="checkbox" id="cb-consent" name="consent" value="yes" required>
+            <span>By checking this box and submitting this form, I give Chris Frasca Insurance Services permission to contact me by phone call, text message, and email about Medicare plans and my request. A licensed insurance agent will contact me. Consent is not required to receive services. Message frequency varies; message and data rates may apply. Reply STOP to opt out of texts. See the <a href="/privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Request a call back</button>
+        <div id="callback-status" class="form-status" role="status" aria-live="polite" style="margin-top:16px;"></div>
+      </form>
+    </div>
+    </div>
+
     <h2>Sources</h2>
+    <p class="fine-print">Last updated November 20, 2026. Facts come from Covered California, HealthCare.gov and Medicare.gov and are linked below.</p>
     <ol class="source-list">
       <li>Covered California, <a href="https://www.coveredca.com/account/renew/moving-to-medicare" target="_blank" rel="noopener">Moving to Medicare</a></li>
       <li>HealthCare.gov, <a href="https://www.healthcare.gov/medicare/changing-from-marketplace-to-medicare/" target="_blank" rel="noopener">Changing from the Marketplace to Medicare</a></li>
@@ -272,7 +312,7 @@
             <li><a href="/index.html">Home</a></li>
             <li><a href="/about.html">About Chris</a></li>
             <li><a href="/medicare-help.html">Medicare Help</a></li>
-            <li><a href="/events.html">Annual Enrollment Events</a></li>
+            <li><a href="/events.html">Workshops</a></li>
             <li><a href="/bookings.html">Book a Consultation</a></li>
             <li><a href="/contact.html">Contact</a></li>
             <li><a href="/privacy-policy.html">Privacy Policy</a></li>
@@ -324,5 +364,6 @@
 <script src="/js/nav.js"></script>
 <script src="/js/tracking.js"></script>
 <script src="/js/callbar.js"></script>
+<script src="/js/callback.js"></script>
 </body>
 </html>
